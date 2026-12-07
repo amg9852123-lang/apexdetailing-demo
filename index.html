@@ -14,6 +14,7 @@ tailwind.config={theme:{extend:{colors:{jet:'#060608',obsidian:'#101114',crimson
 </script>
 <style>
 html{scroll-behavior:smooth}body{background:#060608;color:#F8FAFC;font-family:'Chivo',sans-serif;overflow-x:hidden;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px),repeating-linear-gradient(-45deg,rgba(255,255,255,.025) 0 2px,transparent 2px 6px)}
+section{scroll-margin-top:68px}
 .font-head{font-family:'Oswald',sans-serif}.font-700{font-weight:700}.font-600{font-weight:600}::selection{background:#F4F4F5;color:#060608}
 ::-webkit-scrollbar{width:6px;height:6px}::-webkit-scrollbar-track{background:#060608}::-webkit-scrollbar-thumb{background:#D90429;border-radius:3px}.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{scrollbar-width:none}
 .hero-img{transition:filter .8s ease,transform 8s ease}
@@ -53,17 +54,17 @@ button,a.btn{transition:transform .18s ease,box-shadow .3s ease,background-color
 <div class="mt-5 flex flex-wrap gap-2.5"><button data-testid="hero-calc-btn" class="open-calc bg-crimson text-white font-bold font-head tracking-[.18em] text-xs rounded-[2px] px-5 py-2.5 sm:px-6 sm:py-3 glow-btn">GET CUSTOM WHATSAPP QUOTE</button><button data-testid="hero-inspect-btn" class="open-inspect border border-white/35 text-white font-head tracking-[.18em] text-xs rounded-[2px] px-5 py-2.5 sm:px-6 sm:py-3 hover:border-crimson hover:text-crimson">BOOK FREE PAINT INSPECTION</button></div>
 </div></div></section>
 
-<section id="marques" class="py-10 sm:py-12 bg-obsidian/50 border-y border-white/5 overflow-hidden" data-testid="marques-section">
+<section id="marques" class="py-8 sm:py-11 bg-obsidian/50 border-y border-white/5 overflow-hidden" data-testid="marques-section">
   <div class="max-w-6xl mx-auto px-4 text-center">
     <p class="text-[11px] font-head tracking-[.32em] text-mist uppercase">TRUSTED WITH EVERY MARQUE</p>
-    <h2 class="font-head font-700 text-2xl sm:text-4xl mt-1.5 text-white tracking-wide">OUR APPROACH TO EVERY <span class="text-crimson">CAR</span></h2>
+    <h2 class="font-head font-700 text-2xl sm:text-4xl mt-1 text-white tracking-wide">OUR APPROACH TO EVERY <span class="text-crimson">CAR</span></h2>
   </div>
-  <div class="marquee-wrap mt-7">
+  <div class="marquee-wrap mt-6">
     <div id="marquee-track" class="marquee-track items-center"></div>
   </div>
-  <div class="max-w-xl mx-auto px-4 text-center mt-7">
+  <div class="max-w-xl mx-auto px-4 text-center mt-6">
     <p class="text-mist text-xs sm:text-sm leading-relaxed">Every step is deliberate and every product has a purpose. We match the finish to your car, how you drive it, and the standard you expect.</p>
-    <div class="mt-5 grid grid-cols-3 gap-2 border-t border-white/10 pt-4 text-center">
+    <div class="mt-4 grid grid-cols-3 gap-2 border-t border-white/10 pt-3.5 pb-1 text-center">
       <div><span class="font-head font-700 text-lg sm:text-2xl text-white tracking-wider">INSPECT</span><p class="text-[10px] font-head tracking-[.2em] text-mist mt-0.5">01 · PAINT CHECK</p></div>
       <div class="border-x border-white/10"><span class="font-head font-700 text-lg sm:text-2xl text-white tracking-wider">CORRECT</span><p class="text-[10px] font-head tracking-[.2em] text-mist mt-0.5">02 · SWIRL REMOVAL</p></div>
       <div><span class="font-head font-700 text-lg sm:text-2xl text-crimson tracking-wider">PROTECT</span><p class="text-[10px] font-head tracking-[.2em] text-mist mt-0.5">03 · PPF / CERAMIC</p></div>
@@ -138,18 +139,18 @@ const CONFIG={
  hours:"Daily: 10:00 AM – 8:30 PM",
  images:{hero:"https://i.ibb.co/p66zHS5S/41274-clean.png"},
  marqueLogos:[
- {name:"Toyota",src:"https://cdn.simpleicons.org/toyota/ffffff",h:42},
- {name:"Mercedes-Benz",src:"https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg",h:48},
- {name:"BMW",src:"https://cdn.simpleicons.org/bmw/ffffff",h:48},
- {name:"Audi",src:"https://cdn.simpleicons.org/audi/ffffff",h:34},
- {name:"Land Rover",src:"https://upload.wikimedia.org/wikipedia/en/9/9f/Land_Rover_logo_black.svg",h:44},
- {name:"Porsche",src:"https://cdn.simpleicons.org/porsche/ffffff",h:52},
- {name:"Lexus",src:"https://upload.wikimedia.org/wikipedia/en/d/d1/Lexus_division_emblem.svg",h:42},
- {name:"Volvo",src:"https://cdn.simpleicons.org/volvo/ffffff",h:48},
- {name:"Rolls-Royce",src:"https://upload.wikimedia.org/wikipedia/commons/5/52/Rolls-Royce_Motor_Cars_logo.svg",h:52},
- {name:"Lamborghini",svg:`<svg style="height:52px;width:auto" viewBox="0 0 100 116" fill="none" stroke="currentColor" stroke-width="5"><path d="M12 10 L50 4 L88 10 L82 78 C78 96 50 110 50 110 C50 110 22 96 18 78 Z"/><text x="50" y="25" text-anchor="middle" fill="currentColor" stroke="none" font-family="Oswald,sans-serif" font-weight="700" font-size="9.5" letter-spacing="1.4">LAMBORGHINI</text><path d="M34 72 C36 60 44 52 54 48 L64 40 L60 48 L68 46 L60 54 C64 60 66 68 62 78 L56 76 L58 68 L48 70 L44 82 L38 80 L42 68 L34 72 Z" fill="currentColor" stroke="none"/></svg>`},
- {name:"Maserati",src:"https://cdn.simpleicons.org/maserati/ffffff",h:52},
- {name:"Mini",src:"https://cdn.simpleicons.org/mini/ffffff",h:42}
+ {name:"Toyota",src:"https://cdn.simpleicons.org/toyota/ffffff",h:52,mw:140},
+ {name:"Mercedes-Benz",src:"https://upload.wikimedia.org/wikipedia/commons/9/90/Mercedes-Logo.svg",h:52,mw:120},
+ {name:"BMW",src:"https://cdn.simpleicons.org/bmw/ffffff",h:52,mw:120},
+ {name:"Audi",src:"https://cdn.simpleicons.org/audi/ffffff",h:46,mw:165},
+ {name:"Land Rover",src:"https://upload.wikimedia.org/wikipedia/en/9/9f/Land_Rover_logo_black.svg",h:52,mw:150},
+ {name:"Porsche",src:"https://cdn.simpleicons.org/porsche/ffffff",h:56,mw:120},
+ {name:"Lexus",src:"https://upload.wikimedia.org/wikipedia/en/d/d1/Lexus_division_emblem.svg",h:50,mw:145},
+ {name:"Volvo",src:"https://cdn.simpleicons.org/volvo/ffffff",h:52,mw:120},
+ {name:"Rolls-Royce",src:"https://upload.wikimedia.org/wikipedia/commons/5/52/Rolls-Royce_Motor_Cars_logo.svg",h:56,mw:120},
+ {name:"Lamborghini",html:`<div class="relative flex items-center justify-center" style="width:52px;height:60px"><svg viewBox="0 0 100 116" class="w-full h-full" fill="none"><path d="M8 10 Q50 1 92 10 L86 78 C82 97 50 112 50 112 C50 112 18 97 14 78 Z" stroke="#ffffff" stroke-width="4.5"/><path d="M14 15 Q50 7 86 15 L81 75 C77 91 50 105 50 105 C50 105 23 91 19 75 Z" stroke="#ffffff" stroke-width="1.8"/><text x="50" y="29" text-anchor="middle" fill="#ffffff" font-family="Oswald,sans-serif" font-weight="700" font-size="10.5" letter-spacing="1.2">LAMBORGHINI</text></svg><img src="https://cdn.simpleicons.org/lamborghini/ffffff" alt="Lamborghini" style="position:absolute;bottom:10px;width:30px;height:30px;object-fit:contain"></div>`},
+ {name:"Maserati",src:"https://cdn.simpleicons.org/maserati/ffffff",h:56,mw:120},
+ {name:"Mini",src:"https://cdn.simpleicons.org/mini/ffffff",h:54,mw:165}
  ],
  services:[
  {id:"ppf",name:"TPU PPF (Gloss / Stealth Matte)",tag:"PAINT PROTECTION FILM",img:"https://i.ibb.co/33mQ04S/42853-clean.png",warranty:"5 to 10-Year E-Warranty",bay:"2–3 Days in Bay",features:["Self-healing clear or satin matte TPU film","Stops highway stone chips, swirl marks & key scratches","Full-front or full-body coverage with wrapped edges","Hydrophobic top coat — washes stay effortless"]},
@@ -231,9 +232,9 @@ $("#footer-address-text").textContent=CONFIG.address;$("#footer-hours-text").tex
 const revealIO=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("revealed");revealIO.unobserve(e.target)}}),{threshold:.12});
 $$(".reveal").forEach(el=>revealIO.observe(el));
 
-const marqueeHtml=CONFIG.marqueLogos.map(m=>m.svg
-  ? `<div class="shrink-0 w-28 sm:w-36 h-16 flex items-center justify-center text-white marque-logo">${m.svg}</div>`
-  : `<div class="shrink-0 w-28 sm:w-36 h-16 flex items-center justify-center"><img src="${m.src}" alt="${m.name}" style="height:${m.h}px;max-width:116px;width:auto" class="object-contain marque-logo" onerror="this.parentElement.style.display='none'"></div>`
+const marqueeHtml=CONFIG.marqueLogos.map(m=>m.html
+  ? `<div class="shrink-0 w-32 sm:w-40 h-16 flex items-center justify-center marque-logo">${m.html}</div>`
+  : `<div class="shrink-0 w-32 sm:w-40 h-16 flex items-center justify-center"><img src="${m.src}" alt="${m.name}" style="height:${m.h}px;max-width:${m.mw}px;width:auto" class="object-contain marque-logo" onerror="this.parentElement.style.display='none'"></div>`
 ).join("");
 $("#marquee-track").innerHTML=`<div class="flex items-center gap-6 sm:gap-10 shrink-0">${marqueeHtml}</div><div class="flex items-center gap-6 sm:gap-10 shrink-0" aria-hidden="true">${marqueeHtml}</div>`;
 
